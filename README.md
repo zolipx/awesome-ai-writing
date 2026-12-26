@@ -126,6 +126,7 @@
 | [humanizer-workbench](https://github.com/aprempeh-tech/humanizer-workbench) | CLI 与 Claude Code Skill，用于发现 AI 写作模式并改善语气和节奏。 | Python |
 | [humanize-writing](https://github.com/aaaronmiller/humanize-writing) | 去除 AI 写作习惯、调整语气。 | JavaScript |
 | [humanizer-AI-writing](https://github.com/Hessevalentino/humanizer-AI-writing) | 基于 AI 写作特征清单的自然化写作工具。 | 未标注 |
+| [Humanizer RU (ilyautov)](https://github.com/ilyautov/humanizer-ru) | 精简俄语草稿中的套话，在本地对比改稿前后的日期、金额和人名。 | Python |
 
 ## 收录标准
 
