@@ -1,63 +1,63 @@
 # Daily Update Report
 
-> Generated: 2026-08-19T14:12:34+00:00 (UTC)
+> Generated: 2027-01-02T01:08:41+00:00 (UTC)
 > This report is evidence for review. It does not directly edit `README.md`.
 
 ## Existing Entries
 
 | Repository | State | License | Stars | Last push | Notes |
 | --- | --- | --- | ---: | --- | --- |
-| [blader/humanizer](https://github.com/blader/humanizer) | ok | MIT | 36542 | 2026-08-19 | - |
-| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | ok | MIT | 15888 | 2026-03-17 | - |
-| [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | ok | MIT | 3124 | 2026-08-17 | - |
-| [docwriter-org/plain-writing-skill](https://github.com/docwriter-org/plain-writing-skill) | ok | MIT | 347 | 2026-08-15 | - |
-| [harshaneel/humanize](https://github.com/harshaneel/humanize) | ok | MIT | 371 | 2026-07-10 | - |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | ok | MIT | 29239 | 2026-08-18 | - |
-| [anthropics/skills](https://github.com/anthropics/skills) | ok | UNDECLARED | 170424 | 2026-08-18 | license undeclared |
-| [openai/skills](https://github.com/openai/skills) | ok | UNDECLARED | 25042 | 2026-07-14 | license undeclared |
-| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ok | MIT | 30546 | 2026-08-18 | - |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ok | UNDECLARED | 72793 | 2026-08-10 | license undeclared |
-| [worldwonderer/oh-story-claudecode](https://github.com/worldwonderer/oh-story-claudecode) | ok | MIT | 5796 | 2026-08-19 | - |
-| [EthanYoQ/AI-Novel-Writer](https://github.com/EthanYoQ/AI-Novel-Writer) | ok | GPL-3.0 | 405 | 2026-08-19 | - |
+| [blader/humanizer](https://github.com/blader/humanizer) | ok | MIT | 86551 | 2026-12-30 | - |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | ok | MIT | 19927 | 2026-03-17 | - |
+| [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | ok | MIT | 7141 | 2027-01-01 | - |
+| [docwriter-org/plain-writing-skill](https://github.com/docwriter-org/plain-writing-skill) | ok | MIT | 764 | 2026-12-22 | - |
+| [harshaneel/humanize](https://github.com/harshaneel/humanize) | ok | MIT | 692 | 2026-09-22 | - |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | ok | MIT | 46097 | 2026-12-29 | - |
+| [anthropics/skills](https://github.com/anthropics/skills) | ok | UNDECLARED | 214299 | 2026-12-22 | license undeclared |
+| [openai/skills](https://github.com/openai/skills) | ok | UNDECLARED | 30956 | 2026-10-28 | archived, license undeclared |
+| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/claude-code-skills) | ok | MIT | 38771 | 2026-12-31 | - |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ok | UNDECLARED | 82633 | 2026-09-18 | license undeclared |
+| [worldwonderer/oh-story-claudecode](https://github.com/zenstory-ai/oh-story) | ok | MIT | 10130 | 2027-01-01 | - |
+| [EthanYoQ/AI-Novel-Writer](https://github.com/EthanYoQ/Pagekin) | ok | GPL-3.0 | 4184 | 2027-01-02 | - |
 | [scpuny/inkwise](https://github.com/scpuny/inkwise) | ok | MIT | 3 | 2026-07-19 | - |
-| [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) | ok | MIT | 2870 | 2026-08-11 | - |
-| [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | ok | MIT | 867 | 2026-08-19 | - |
-| [HZ-KMNO/web-novel-writing-guidance-skill](https://github.com/HZ-KMNO/web-novel-writing-guidance-skill) | ok | MIT | 1 | 2026-07-09 | - |
-| [YILING0013/AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator) | ok | AGPL-3.0 | 5932 | 2026-08-01 | - |
-| [ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) | ok | NOASSERTION | 2549 | 2026-08-16 | - |
-| [wfcz10086/AI-automatically-generates-novels](https://github.com/wfcz10086/AI-automatically-generates-novels) | ok | Apache-2.0 | 918 | 2025-07-01 | - |
-| [Deng-m1/MaliangAINovalWriter](https://github.com/Deng-m1/MaliangAINovalWriter) | ok | UNDECLARED | 852 | 2026-07-19 | license undeclared |
-| [inliver233/Ai-Novel](https://github.com/inliver233/Ai-Novel) | ok | UNDECLARED | 743 | 2026-07-28 | license undeclared |
-| [Nigh/show-me-the-story](https://github.com/Nigh/show-me-the-story) | ok | MIT | 486 | 2026-08-12 | - |
-| [xiamuceer-j/MuMuAINovel](https://github.com/xiamuceer-j/MuMuAINovel) | ok | GPL-3.0 | 2862 | 2026-08-17 | - |
-| [duoyang666/ai_novel](https://github.com/duoyang666/ai_novel) | ok | Apache-2.0 | 476 | 2026-06-24 | - |
-| [kele-tao/AI_Novel](https://github.com/kele-tao/AI_Novel) | ok | Apache-2.0 | 251 | 2026-07-30 | - |
-| [heider-x/vela](https://github.com/heider-x/vela) | ok | GPL-3.0 | 521 | 2026-08-17 | - |
-| [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) | ok | MIT | 548 | 2026-08-19 | - |
-| [flyhunterl/flymd](https://github.com/flyhunterl/flymd) | ok | NOASSERTION | 871 | 2026-07-22 | - |
-| [xhongc/ai_story](https://github.com/xhongc/ai_story) | ok | UNDECLARED | 1378 | 2026-08-06 | license undeclared |
-| [jbilcke-hf/clapper](https://github.com/jbilcke-hf/clapper) | ok | GPL-3.0 | 2330 | 2025-08-01 | - |
-| [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | ok | UNDECLARED | 33110 | 2026-08-19 | license undeclared |
-| [ollama/ollama](https://github.com/ollama/ollama) | ok | MIT | 178960 | 2026-08-19 | - |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | ok | NOASSERTION | 33383 | 2026-08-19 | - |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | ok | AGPL-3.0 | 45886 | 2026-08-19 | - |
-| [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | ok | MIT | 710 | 2026-05-18 | - |
-| `shyuan/writing-humanizer` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| [Holden323/ai-to-human-zh](https://github.com/Holden323/ai-to-human-zh) | ok | MIT | 26 | 2026-07-31 | - |
-| `op7418/Humanizer-zh` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `lynote-ai/humanize-text` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| [smixs/humanizer-ru](https://github.com/smixs/humanizer-ru) | ok | MIT | 138 | 2026-08-05 | - |
-| `marmbiz/humanizer-de` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `DadaNanjesha/AI-Text-Humanizer-App` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `DadaNanjesha/AI-content-detector-Humanizer` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `rudra496/StealthHumanizer` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `sanjaysah101/humanize-ai` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `wx5352/AI-Human` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `haidrrrry/humanize-ai-writing` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `avikbal-dm/anti-ai-writing-claude-skill` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `aprempeh-tech/humanizer-workbench` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `aaaronmiller/humanize-writing` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
-| `Hessevalentino/humanizer-AI-writing` | unverified | - | - | - | `HTTP Error 403: rate limit exceeded` |
+| [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) | ok | MIT | 5180 | 2026-12-26 | - |
+| [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | ok | MIT | 1324 | 2027-01-01 | - |
+| [HZ-KMNO/web-novel-writing-guidance-skill](https://github.com/HZ-KMNO/web-novel-writing-guidance-skill) | ok | MIT | 7 | 2026-07-09 | - |
+| [YILING0013/AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator) | ok | AGPL-3.0 | 6768 | 2026-11-05 | - |
+| [ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) | ok | AGPL-3.0 | 3987 | 2027-01-01 | - |
+| [wfcz10086/AI-automatically-generates-novels](https://github.com/wfcz10086/AI-automatically-generates-novels) | ok | Apache-2.0 | 987 | 2026-09-14 | - |
+| [Deng-m1/MaliangAINovalWriter](https://github.com/Deng-m1/MaliangAINovalWriter) | ok | UNDECLARED | 936 | 2026-08-20 | license undeclared |
+| [inliver233/Ai-Novel](https://github.com/inliver233/Ai-Novel) | ok | UNDECLARED | 805 | 2026-07-28 | license undeclared |
+| [Nigh/show-me-the-story](https://github.com/Nigh/show-me-the-story) | ok | MIT | 672 | 2026-12-11 | - |
+| [xiamuceer-j/MuMuAINovel](https://github.com/xiamuceer-j/MuMuAINovel) | ok | GPL-3.0 | 3459 | 2026-12-10 | - |
+| [duoyang666/ai_novel](https://github.com/duoyang666/ai_novel) | ok | Apache-2.0 | 484 | 2026-06-24 | - |
+| [kele-tao/AI_Novel](https://github.com/kele-tao/AI_Novel) | ok | Apache-2.0 | 262 | 2026-12-23 | - |
+| [heider-x/vela](https://github.com/heider-x/vela) | ok | GPL-3.0 | 595 | 2026-10-19 | - |
+| [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) | ok | MIT | 1138 | 2027-01-01 | - |
+| [flyhunterl/flymd](https://github.com/flyhunterl/flymd) | ok | NOASSERTION | 904 | 2026-12-04 | - |
+| [xhongc/ai_story](https://github.com/xhongc/ai_story) | ok | UNDECLARED | 2292 | 2027-01-01 | license undeclared |
+| [jbilcke-hf/clapper](https://github.com/jbilcke-hf/clapper) | ok | GPL-3.0 | 2327 | 2025-08-01 | - |
+| [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | ok | UNDECLARED | 37048 | 2026-08-19 | license undeclared |
+| [ollama/ollama](https://github.com/ollama/ollama) | ok | MIT | 192156 | 2027-01-01 | - |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | ok | NOASSERTION | 39285 | 2027-01-01 | - |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | ok | AGPL-3.0 | 47938 | 2027-01-01 | - |
+| [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | ok | MIT | 1059 | 2026-12-10 | - |
+| [shyuan/writing-humanizer](https://github.com/shyuan/writing-humanizer) | ok | MIT | 34 | 2026-06-21 | - |
+| [Holden323/ai-to-human-zh](https://github.com/Holden323/ldm-skill) | ok | MIT | 45 | 2026-11-18 | - |
+| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | ok | MIT | 26061 | 2026-09-23 | - |
+| [lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) | ok | MIT | 3322 | 2026-12-24 | - |
+| [smixs/humanizer-ru](https://github.com/smixs/humanizer-ru) | ok | MIT | 272 | 2026-09-23 | - |
+| [marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de) | ok | NOASSERTION | 263 | 2027-01-01 | - |
+| [DadaNanjesha/AI-Text-Humanizer-App](https://github.com/DadaNanjesha/AI-Text-Humanizer-App) | ok | MIT | 457 | 2025-11-11 | - |
+| [DadaNanjesha/AI-content-detector-Humanizer](https://github.com/DadaNanjesha/AI-content-detector-Humanizer) | ok | MIT | 103 | 2025-12-15 | - |
+| [rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) | ok | MIT | 282 | 2027-01-01 | - |
+| [sanjaysah101/humanize-ai](https://github.com/sanjaysah101/humanize-ai) | ok | MIT | 64 | 2026-03-23 | - |
+| [wx5352/AI-Human](https://github.com/wx5352/AI-Human) | ok | UNDECLARED | 145 | 2026-07-10 | license undeclared |
+| [haidrrrry/humanize-ai-writing](https://github.com/haidrrrry/humanize-ai-writing) | ok | MIT | 34 | 2026-07-01 | - |
+| [avikbal-dm/anti-ai-writing-claude-skill](https://github.com/avikbal-dm/anti-ai-writing-claude-skill) | ok | UNDECLARED | 8 | 2026-06-16 | license undeclared |
+| [aprempeh-tech/humanizer-workbench](https://github.com/aprempeh-tech/humanizer-workbench) | ok | MIT | 2 | 2026-10-14 | - |
+| [aaaronmiller/humanize-writing](https://github.com/aaaronmiller/humanize-writing) | ok | MIT | 10 | 2026-12-07 | - |
+| [Hessevalentino/humanizer-AI-writing](https://github.com/Hessevalentino/humanizer-AI-writing) | ok | UNDECLARED | 1 | 2026-01-25 | license undeclared |
 
 ## Candidate Discovery
 
@@ -65,31 +65,31 @@ Candidates are not recommendations. A candidate needs manual review before READM
 
 | Repository | Tier | Score | Stars | License | Description | Evidence |
 | --- | --- | ---: | ---: | --- | --- | --- |
-| [alfredxw/denova](https://github.com/alfredxw/denova) | A | 10 | 635 | Apache-2.0 | An AI creative platform for novel writing and AI generated RPG, with built-in support for AI agents, Skills, subagent wo | topic match, license declared, 100+ stars, active within 180 days, description present; pushed 2026-08-19 |
-| [skyfiredao/dreampowers](https://github.com/skyfiredao/dreampowers) | A | 9 | 67 | GPL-3.0 | A complete AI skill set for Chinese novel writing for opencode（opencode中文小说写作技能包） | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2026-07-02 |
-| [ExplosiveCoderflome/ani-book-skill](https://github.com/ExplosiveCoderflome/ani-book-skill) | A | 9 | 50 | Apache-2.0 | 面向 Codex 的长篇中文小说生产 Skill：以可恢复的 Markdown 工作流贯通灵感、规划、章节写作、审校与连续性管理。 | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2026-07-21 |
-| [tance-mang/chinese-webnovel-skills](https://github.com/tance-mang/chinese-webnovel-skills) | A | 9 | 36 | MIT | 中文网文写作工具包 · Chinese web-novel writing toolkit (23 skills) — a Claude Code plugin, also works in ChatGPT / DeepSeek / Gem | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2026-06-13 |
-| [bbroot/novel-master](https://github.com/bbroot/novel-master) | A | 9 | 24 | MIT | 中文小说写作skill，出版级中文长篇小说全流程创作技能包。适用于网络连载与实体出版双标准。 | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2026-07-14 |
-| [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) | B | 8 | 2692 | UNDECLARED | 🎭 AI 驱动的中文小说创作助手。三层递进式智能问答、跨会话偏好记忆、中断续写、每章必留悬念钩子、自动校验修复。长篇小说一次性全稿无痛完成。    ⚡ 稳定写作，推荐 非线智能 API nonelinear.com 联系客服报 [写小说]  | topic match, 100+ stars, active within 180 days, description present; pushed 2026-07-22 |
-| [Tomsawyerhu/Chinese-WebNovel-Skill](https://github.com/Tomsawyerhu/Chinese-WebNovel-Skill) | B | 8 | 620 | UNDECLARED | 中文网文小说写作skill | topic match, 100+ stars, active within 180 days, description present; pushed 2026-05-22 |
-| [imerzzhu/ai-novel-writing-skills](https://github.com/imerzzhu/ai-novel-writing-skills) | B | 8 | 9 | MIT | Codex Skills for AI-assisted Chinese webnovel writing | topic match, license declared, active within 180 days, description present; pushed 2026-05-25 |
-| [qingyabailu-git/webfiction-write](https://github.com/qingyabailu-git/webfiction-write) | B | 8 | 8 | MIT | 基于 Codex 的网络小说创作工具集skill — 从构思到完本的完整工作流，面向番茄、起点、七猫、刺猬猫小说等阅读平台。 | topic match, license declared, active within 180 days, description present; pushed 2026-07-31 |
-| [evergreentree97/K-Humanizer](https://github.com/evergreentree97/K-Humanizer) | B | 8 | 8 | MIT | An Agent Skill that makes LLM-written Korean sound natural to Korean readers while preserving facts, numbers, and domain | topic match, license declared, active within 180 days, description present; pushed 2026-08-17 |
-| [apoapostolov/humanizer](https://github.com/apoapostolov/humanizer) | B | 8 | 4 | MIT | Humanizer is an AI writing skill that detects and rewrites common signs of AI-generated prose. It helps agents preserve  | topic match, license declared, active within 180 days, description present; pushed 2026-08-19 |
-| [xiaoyuCR7/long-novel-skill](https://github.com/xiaoyuCR7/long-novel-skill) | B | 8 | 3 | MIT | #网文创作 #小说写作 #AI写作 #去AI味 #长篇小说 #短篇小说 #MCP #Python #零依赖 #Claude Code #Skill 7 Gate 工业化写作闸口，34 题材可插拔，支持长篇百万字一致性。#WebNovel # | topic match, license declared, active within 180 days, description present; pushed 2026-08-16 |
-| [edwardxckf/humanizer-ms](https://github.com/edwardxckf/humanizer-ms) | B | 8 | 2 | MIT | Remove signs of AI-generated writing from Malay (Bahasa Melayu) text. Agent skill for Claude Code, Codex, Cursor, Copilo | topic match, license declared, active within 180 days, description present; pushed 2026-08-17 |
-| [fanjack510-ctrl/chinese-webnovel-editor](https://github.com/fanjack510-ctrl/chinese-webnovel-editor) | B | 8 | 1 | Apache-2.0 | 面向中文网络小说的逐镜头去AI味审查与精修 Skill | topic match, license declared, active within 180 days, description present; pushed 2026-07-15 |
-| [woanderingboy/novel-writing-pipeline](https://github.com/woanderingboy/novel-writing-pipeline) | B | 8 | 1 | MIT | AI long-form novel / webnovel writing pipeline skill (Claude Code / Codex / WorkBuddy). 9-role workflow, 13 style preset | topic match, license declared, active within 180 days, description present; pushed 2026-08-17 |
-| [ouzx6696-cmyk/novel-pro](https://github.com/ouzx6696-cmyk/novel-pro) | B | 8 | 1 | MIT | novel-pro v0.2.2-pro — 中文长篇小说创作 Skill：卷幕章规划、Prompt、Fast/Full 写作、Reader 冷读返修、完本质检 | topic match, license declared, active within 180 days, description present; pushed 2026-08-07 |
-| [behzadsp/humanized-writing-skill](https://github.com/behzadsp/humanized-writing-skill) | B | 8 | 1 | MIT | Agent-agnostic skill for writing natural, humanized, SEO-focused articles and blog content without robotic AI patterns. | topic match, license declared, active within 180 days, description present; pushed 2026-08-19 |
-| [acchuang/zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer) | B | 8 | 1 | MIT | Agent skill that removes AI writing tells from Traditional Chinese and localizes text to Taiwanese Mandarin — 台式中文去 AI 味 | topic match, license declared, active within 180 days, description present; pushed 2026-08-12 |
-| [aa15107688191-collab/chinese-novel-writing-skills](https://github.com/aa15107688191-collab/chinese-novel-writing-skills) | B | 8 | 0 | MIT | 中文小说与番茄网文 Codex Skills：总路由、正文、人物对白、去 AI 腔 | topic match, license declared, active within 180 days, description present; pushed 2026-08-17 |
-| [aimerfeng/novel-to-webnovel](https://github.com/aimerfeng/novel-to-webnovel) | B | 8 | 0 | MIT | Claude Code Skill：翻译腔小说 → 中文网文风格，多阶段并行改写流水线 \| Convert translated novels (JP light novels, MTL drafts) into natural Chin | topic match, license declared, active within 180 days, description present; pushed 2026-07-03 |
-| [adammatthewsteinberger/engineering-influence-skills](https://github.com/adammatthewsteinberger/engineering-influence-skills) | B | 8 | 0 | MIT | Claude Code plugin: the 14-phase Engineering Influence content pipeline (thesis → book → novel → screenplay → AI film →  | topic match, license declared, active within 180 days, description present; pushed 2026-08-18 |
-| [sikasjc/denova](https://github.com/sikasjc/denova) | B | 8 | 0 | Apache-2.0 | An AI creative platform for novel writing and AI generated RPG, with built-in support for AI agents, Skills, subagent wo | topic match, license declared, active within 180 days, description present; pushed 2026-08-18 |
-| [xujie8867/novel-writing](https://github.com/xujie8867/novel-writing) | B | 8 | 0 | MIT | AI 网文小说创作技能包（QwenPaw skill）：单章写作法 + 章后自查清单 + 平台合规红线 + 8篇深层方法论 | topic match, license declared, active within 180 days, description present; pushed 2026-08-18 |
-| [keithadler/the-adversarial-read](https://github.com/keithadler/the-adversarial-read) | B | 8 | 0 | Apache-2.0 | A free Claude skill for novelists: attacks a finished manuscript to find where it fails, and never writes a word of the  | topic match, license declared, active within 180 days, description present; pushed 2026-08-16 |
-| [doristt505/parable-fiction](https://github.com/doristt505/parable-fiction) | B | 8 | 0 | MIT | 一个用于写作超短篇中文哲学寓言小说的 Skill | topic match, license declared, active within 180 days, description present; pushed 2026-08-10 |
+| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | A | 10 | 10130 | MIT | 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels | topic match, license declared, 100+ stars, active within 180 days, description present; pushed 2027-01-01 |
+| [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) | A | 10 | 6921 | MIT | 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI nove | topic match, license declared, 100+ stars, active within 180 days, description present; pushed 2026-12-31 |
+| [tance-mang/chinese-webnovel-skills](https://github.com/tance-mang/chinese-webnovel-skills) | A | 10 | 202 | MIT | AI writing toolkit for Chinese and English fiction, mysteries, plot twists, professional research, screenplays and long- | topic match, license declared, 100+ stars, active within 180 days, description present; pushed 2026-12-29 |
+| [gongyu0918-debug/chinese-official-writing-skill](https://github.com/gongyu0918-debug/chinese-official-writing-skill) | A | 10 | 115 | MIT | 中文公文写作、公文排版、Word排版与公文审校去AI味全流程技能，纯本地零编造。凡需写公文、写个材料、起草正式文件、请示、通知、报告、函、复函、会议纪要、工作总结、年终总结、方案、请假、说明或新闻稿，及速记整稿、审校核账、公开脱敏、GB/T | topic match, license declared, 100+ stars, active within 180 days, description present; pushed 2027-01-01 |
+| [UnderleveledBuilder/awesome-story-skills](https://github.com/UnderleveledBuilder/awesome-story-skills) | A | 9 | 38 | CC0-1.0 | 能直接装、直接用的 AI 写故事开源工具（不是论文清单）：小说、网文、剧本、短剧、跑团、同人和非虚构叙事的 skill、应用和框架，按叙事方法分类 · Ready-to-use open-source tools for LLM story | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2026-12-28 |
+| [ATboy-web/AI_NovelWriter](https://github.com/ATboy-web/AI_NovelWriter) | A | 9 | 20 | NOASSERTION | AI 长篇小说创作工坊 v3.3.3 —— 135 类题材、5 Agent 协作、20 面板工作台、世界线分支与世代传承、插件/MCP/SKILL.md 技能库扩展、多 AI 服务适配与用量统计 | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2027-01-01 |
+| [cxknotjj/chinese-novel-atlas](https://github.com/cxknotjj/chinese-novel-atlas) | A | 9 | 17 | MIT | 把长篇网文编译成可按阅读进度截断的小说设定地图集：人物图谱、设定百科、地点志、势力版图、伏笔台账与地图，每条结论带原文坐标。Agent skill + 在线 demo，不剧透。 | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2027-01-01 |
+| [aijacob/unbot](https://github.com/aijacob/unbot) | A | 9 | 11 | Apache-2.0 | Lint and fix writing that sounds like AI. Scores READMEs, docs and posts 0 to 100, auto-fixes the mechanical tells, rewr | topic match, license declared, 10+ stars, active within 180 days, description present; pushed 2027-01-01 |
+| [danjdewhurst/blue-pencil](https://github.com/danjdewhurst/blue-pencil) | B | 8 | 7 | MIT | An agent skill that edits prose so it reads clear, specific, and human, without inventing facts or flattening the writer | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [ZanePoe/awesome_novel_writing](https://github.com/ZanePoe/awesome_novel_writing) | B | 8 | 6 | MIT | Curated AI novel-writing apps, long-form fiction agents, writing skills, revision tools and screenplay workflows. Defaul | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [yungSNAT/Laconic](https://github.com/yungSNAT/Laconic) | B | 8 | 5 | Apache-2.0 | AI 'humaniser' and 'no AI slop' skill for Claude Code, Codex and other AI agents. Gives direct answers in plain Australi | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [nudarofficial/humanize](https://github.com/nudarofficial/humanize) | B | 8 | 3 | NOASSERTION | Free, open-source AI text humanizer: an Agent Skill that rewrites AI-generated text so it reads naturally, keeps every f | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [ywjnsl/longform-webnovel](https://github.com/ywjnsl/longform-webnovel) | B | 8 | 2 | MIT | Codex Skill for durable, review-gated Chinese webnovel serialization | topic match, license declared, active within 180 days, description present; pushed 2026-12-31 |
+| [Cunwo/ziranxie](https://github.com/Cunwo/ziranxie) | B | 8 | 2 | MIT | 去AI味 Skill / 去AIGC / 降AI率工具：小说、公众号文章、论文写作一键去除AI痕迹，改写后朱雀检测显示人工特征（用户实测100%人工）。去AI味 Skill + 命令行 + MCP插件 + SDK，支持 Claude Cod | topic match, license declared, active within 180 days, description present; pushed 2026-12-31 |
+| [wind127/novel-workflow-skills](https://github.com/wind127/novel-workflow-skills) | B | 8 | 2 | MIT | Six Agent Skills for Chinese novel writing, from worldbuilding and scene planning to drafting, continuity checks, style  | topic match, license declared, active within 180 days, description present; pushed 2026-12-29 |
+| [Batsuren02/mongolian-humanizer](https://github.com/Batsuren02/mongolian-humanizer) | B | 8 | 2 | MIT | Rewrite AI-generated Mongolian text so it reads like a native speaker wrote it. Agent skill for Claude Code, Codex, Curs | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [sbx66/webnovel-en-translate](https://github.com/sbx66/webnovel-en-translate) | B | 8 | 1 | MIT | Agent skill for English web novels on Webnovel/Inkstone: Chinese-to-English translation and original English writing, Ma | topic match, license declared, active within 180 days, description present; pushed 2026-12-31 |
+| [hytroxu/wuru-creation-mentor](https://github.com/hytroxu/wuru-creation-mentor) | B | 8 | 1 | MIT | AI 创作专家：五镜头拆解高收入作家技法，产出可直接动笔的创作指引卡，再调用内置写作技能落地成稿。Chinese fiction mentor plugin: craft analysis + writing skill. | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [hytroxu/wuru-fiction-writing](https://github.com/hytroxu/wuru-fiction-writing) | B | 8 | 1 | MIT | 中文小说写作技能：从零写作、去AI味、改稿、审稿评稿六步流程，本地脚本交付闸门兜底，无需 API Key。Chinese fiction-writing skill: de-AI, rewrite, critique — local, no | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [3orionkings/humanizer](https://github.com/3orionkings/humanizer) | B | 8 | 1 | MIT | Agent skill that removes the signs of AI writing from text, keeps every fact, and checks its own rewrite with a linter.  | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [Soturine/VozNativa](https://github.com/Soturine/VozNativa) | B | 8 | 1 | NOASSERTION | Brazilian Portuguese writing-voice engine and agent skill for semantic-preserving humanization, contextual style, region | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [seira-14/unslop](https://github.com/seira-14/unslop) | B | 8 | 1 | MIT | One unified anti-slop skill for AI agents: human prose, UI craft, code discipline, and deterministic audit CLI. | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [soiyu/gaibi-deai-skill](https://github.com/soiyu/gaibi-deai-skill) | B | 8 | 0 | MIT | 改笔（Gaibi）中文网文/公众号/视频口播双模保真去AI味 Agent Skill v2.0｜免Key即享本地扫描与原创四锁三镜去味法，绑定个人API Key直连云端专训精修与红绿对照台（适配 WorkBuddy / SkillHub / | topic match, license declared, active within 180 days, description present; pushed 2027-01-01 |
+| [hanminxin/GengKit](https://github.com/hanminxin/GengKit) | B | 8 | 0 | MIT | 引梗据典 · 可离线查询的中文梗库。3 万多条网络梗和流行语，支持谐音查词、按作品找台词、按场景找用法。Offline Chinese meme dictionary for readers, writers and AI agents.  | topic match, license declared, active within 180 days, description present; pushed 2026-12-29 |
+| [Kendery/chinese-webnovel-skill](https://github.com/Kendery/chinese-webnovel-skill) | B | 8 | 0 | MIT | Reusable Agent Skill for serialized Chinese web novels & short-drama fiction: scoped context, continuity ledger, multi-l | topic match, license declared, active within 180 days, description present; pushed 2026-12-29 |
 
 ## Quality Gate
 
